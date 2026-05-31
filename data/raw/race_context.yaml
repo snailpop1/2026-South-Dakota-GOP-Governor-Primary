@@ -1,0 +1,17 @@
+as_of_date: 2026-05-28
+state: South Dakota
+party: Republican
+office: Governor
+primary_date: 2026-06-02
+runoff_date: 2026-07-28
+runoff_threshold_pct: 35.0
+primary_type: closed
+race_notes:
+  - South Dakota uses a 35% threshold for gubernatorial primaries; if no candidate reaches it, the top two advance to a July 28 runoff.
+  - The 2026 Secretary of State results page visible before the election is explicitly marked as test mode and is not used as evidence of actual votes.
+  - Republicans held roughly 319,515 registrations on May 1, 2026, versus 137,320 Democrats and 157,297 NPA/IND registrants.
+  - The winner of the Republican nomination is heavily favored in the November general election.
+source_urls:
+  - https://www.sdnewswatch.org/south-dakota-voter-guide-primary-general-election/
+  - https://sdsos.gov/elections-voting/upcoming-elections/voter-registration-totals/voter-registration-comparison-table.aspx
+  - https://electionresults.sd.gov/Default.aspx

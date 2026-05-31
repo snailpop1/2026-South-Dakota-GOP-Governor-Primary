@@ -1,0 +1,5 @@
+subject,poll_id,approval,disapproval,group,source_url,notes
+Larry Rhoden,sdnw_apr_2026,53,29,all_voters,https://www.sdnewswatch.org/south-dakota-poll-trump-noem-rounds-thune-rhoden/,"All-voter statewide approval in April."
+Larry Rhoden,emerson_may_2026,26,39,all_voters,https://emersoncollegepolling.com/south-dakota-2026-poll-toby-doeden-dusty-johnson-lead-primary-for-governor/,"May all-voter approval in Emerson release."
+Dusty Johnson,emerson_may_2026,25,55,all_voters,https://emersoncollegepolling.com/south-dakota-2026-poll-toby-doeden-dusty-johnson-lead-primary-for-governor/,"May all-voter approval in Emerson release."
+Dusty Johnson,emerson_may_2026_gop,35,45,republicans,https://emersoncollegepolling.com/south-dakota-2026-poll-toby-doeden-dusty-johnson-lead-primary-for-governor/,"Republican-only approval/disapproval reported in Emerson release."

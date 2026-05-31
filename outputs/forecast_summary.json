@@ -1,0 +1,35 @@
+{
+  "as_of_date": "2026-05-28",
+  "official_model_top_pick": "Toby Doeden",
+  "market_blended_top_pick": "Toby Doeden",
+  "baseline_win_probabilities": {
+    "Toby Doeden": 0.49732,
+    "Dusty Johnson": 0.4801,
+    "Larry Rhoden": 0.02258,
+    "Jon Hansen": 0.0
+  },
+  "market_blended_probabilities": {
+    "Toby Doeden": 0.4912995941059076,
+    "Dusty Johnson": 0.4534006853420744,
+    "Larry Rhoden": 0.0426484959051706,
+    "Jon Hansen": 0.012651224646847429
+  },
+  "runoff_probabilities": {
+    "p_runoff": 0.69998,
+    "p_no_runoff": 0.30001999999999995,
+    "p_johnson_clears_35": 0.30002,
+    "p_doeden_clears_35": 0.0,
+    "p_rhoden_clears_35": 0.0,
+    "p_hansen_clears_35": 0.0
+  },
+  "electorate_takeaways": [
+    "The electorate skews older: voters age 50+ make up 61.4% of the April 2026 likely GOP electorate.",
+    "West River is the largest regional bloc at 32.0% of likely GOP primary voters.",
+    "The electorate is modestly male: Male voters account for 55.8%."
+  ],
+  "uncertainty_drivers": [
+    "Runoff risk is the biggest uncertainty: the model sends the race to a runoff 70.0% of the time.",
+    "Markets do not dramatically disagree with the model leader.",
+    "Scenario sensitivity remains meaningful: 2 different winners appear across the scenario set."
+  ]
+}

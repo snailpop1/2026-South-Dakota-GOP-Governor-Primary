@@ -1,0 +1,11 @@
+dimension,group_name,leader,leader_support_pct
+age,18-34,Larry Rhoden,32.9
+age,35-49,Dusty Johnson,30.2
+age,50-64,Dusty Johnson,27.2
+age,65+,Larry Rhoden,29.3
+gender,Female,Larry Rhoden,28.8
+gender,Male,Dusty Johnson,31.1
+region,East River/North,Dusty Johnson,33.6
+region,East River/South,Larry Rhoden,31.8
+region,Sioux Falls Metro,Dusty Johnson,25.4
+region,West River,Larry Rhoden,32.9

@@ -1,0 +1,6 @@
+election_date,election_type,registered_voters,votes_cast,turnout_pct,source_url
+2016-06-07,primary,524498,141044,26.89,https://sdsos.gov/elections-voting/election-resources/election-history/registration_turnout.aspx
+2018-06-05,primary,530890,154342,29.07,https://sdsos.gov/elections-voting/election-resources/election-history/registration_turnout.aspx
+2020-06-02,primary,549369,186896,34.02,https://sdsos.gov/elections-voting/election-resources/election-history/registration_turnout.aspx
+2022-06-07,primary,582371,186896,32.09,https://sdsos.gov/elections-voting/assets/Election%20Returns%202022.pdf
+2024-06-04,primary,603587,100505,16.65,https://sdsos.gov/elections-voting/election-resources/election-history/registration_turnout.aspx

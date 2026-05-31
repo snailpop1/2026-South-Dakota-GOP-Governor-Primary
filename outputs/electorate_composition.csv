@@ -1,0 +1,11 @@
+dimension,group_name,share_pct,sample_n,source_url,notes
+age,18-34,11.6,58,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+age,35-49,26.4,132,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+age,50-64,27.0,135,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+age,65+,34.4,172,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+gender,Male,55.8,279,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+gender,Female,44.2,221,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+region,Sioux Falls Metro,27.0,135,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+region,East River/South,17.0,85,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+region,East River/North,24.0,120,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate
+region,West River,32.0,160,https://www.sdnewswatch.org/content/files/2026/04/2026-04-GOP-primary-voter-demographics.pdf,April 2026 likely GOP primary electorate

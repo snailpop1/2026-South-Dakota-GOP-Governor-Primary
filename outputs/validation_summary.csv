@@ -1,0 +1,11 @@
+check_name,status,observed_value,expected_value
+baseline_probabilities_sum_to_one,pass,1.0,1.0
+runoff_pair_probabilities_match_runoff_rate,pass,0.6999799999999999,0.69998
+market_overlay_within_cap,pass,0.25,<= 0.25
+source_manifest_includes_modeled_inputs,pass,7.0,>= 5
+scenario_baseline_turnout_probabilities_sum_to_one,pass,1.0,1.0
+scenario_older_electorate_probabilities_sum_to_one,pass,1.0,1.0
+scenario_male_heavy_probabilities_sum_to_one,pass,1.0000000000000002,1.0
+scenario_west_river_probabilities_sum_to_one,pass,1.0,1.0
+scenario_anti_establishment_probabilities_sum_to_one,pass,1.0,1.0
+scenario_establishment_recovery_probabilities_sum_to_one,pass,1.0,1.0

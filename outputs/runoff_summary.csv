@@ -1,0 +1,4 @@
+candidate_a,candidate_b,p_pair_of_all_sims,p_pair_given_runoff,candidate_a_win_given_pair,candidate_b_win_given_pair
+Dusty Johnson,Toby Doeden,0.67404,0.9629417983370954,0.262180286036437,0.7378197139635629
+Dusty Johnson,Larry Rhoden,0.02518,0.03597245635589588,0.10325655281969817,0.8967434471803019
+Dusty Johnson,Jon Hansen,0.00076,0.0010857453070087716,1.0,0.0

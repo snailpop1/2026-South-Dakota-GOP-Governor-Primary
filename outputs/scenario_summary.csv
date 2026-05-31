@@ -1,0 +1,7 @@
+scenario_key,scenario_label,top_pick,top_pick_probability,runoff_probability,note
+baseline_turnout,Baseline turnout,Toby Doeden,0.4912995941059076,0.69998,No extra turnout skew beyond the baseline model.
+older_electorate,Older electorate overperformance,Dusty Johnson,0.5723956853420744,0.58714,Weights the 65+ bloc more heavily than the April 2026 electorate baseline.
+male_heavy,Male-heavy turnout,Dusty Johnson,0.5639656853420744,0.54482,Assumes the electorate is modestly more male than the April 2026 benchmark.
+west_river,West River overperformance,Dusty Johnson,0.5069806853420744,0.64158,Assumes higher-than-baseline turnout from the West River bloc.
+anti_establishment,Anti-establishment consolidation,Toby Doeden,0.7851645941059076,0.92584,Favors outsider and movement-conservative energy over institutional support.
+establishment_recovery,Establishment recovery,Dusty Johnson,0.7163506853420744,0.37908,Assumes traditional party networks and pragmatic voters consolidate late.
