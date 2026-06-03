@@ -1,6 +1,6 @@
 dataset_name,relative_path,source_type,retrieval_date,directness,confidence_tier,model_consumes,notes
 polls,data/raw/polls.csv,polls,2026-05-28,mixed,verified,1,"Model-eligible polls are filtered inside code; archive can include excluded early-field polls."
-markets,data/raw/markets.csv,prediction_markets,2026-05-28,mixed,inferred,1,"Markets are normalized and used only as capped nominee-level overlay."
+markets,data/raw/markets.csv,prediction_markets,2026-06-02,mixed,inferred,1,"Includes June 2 primary-day Kalshi/Robinhood and Polymarket snapshots; markets are normalized and used only as capped nominee-level overlay."
 finance,data/raw/finance.csv,campaign_finance,2026-05-28,mixed,verified,1,"Candidate finance data based on public reporting summaries."
 approvals,data/raw/approvals.csv,approval_polling,2026-05-28,mixed,verified,1,"Approval figures from public polling releases."
 registration,data/raw/registration.csv,official_registration,2026-05-28,direct,verified,1,"Secretary of State registration totals."

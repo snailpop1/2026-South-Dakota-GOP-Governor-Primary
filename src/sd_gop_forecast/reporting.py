@@ -155,7 +155,7 @@ def write_report(
             "- Internal polling is downweighted.",
             "- Prediction markets are used only as a light overlay on final nomination odds, not as the main forecast engine.",
             "- County-level turnout baselines are included for reference, but current county-level candidate preference polling remains limited.",
-            "- If a major endorsement or scandal lands after May 28, 2026, the forecast should be rerun.",
+            f"- If a major endorsement, scandal, or vote-result update lands after {race_context['as_of_date']}, the forecast should be rerun.",
         ]
     )
 

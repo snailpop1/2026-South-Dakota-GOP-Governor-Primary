@@ -76,7 +76,7 @@ python scripts\run_forecast.py
 
 ## Current Snapshot
 
-As of `2026-05-28`, the model is calibrated to the publicly verifiable environment available on that date. Start with:
+As of `2026-06-02`, the model is calibrated to the publicly verifiable pre-results environment available on primary day. Start with:
 
 - `outputs/forecast_summary.csv`
 - `outputs/baseline_model_summary.csv`

@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-05-28",
+  "as_of_date": "2026-06-02",
   "official_model_top_pick": "Toby Doeden",
   "market_blended_top_pick": "Toby Doeden",
   "baseline_win_probabilities": {
@@ -9,10 +9,10 @@
     "Jon Hansen": 0.0
   },
   "market_blended_probabilities": {
-    "Toby Doeden": 0.4912995941059076,
-    "Dusty Johnson": 0.4534006853420744,
-    "Larry Rhoden": 0.0426484959051706,
-    "Jon Hansen": 0.012651224646847429
+    "Toby Doeden": 0.4933904156611375,
+    "Dusty Johnson": 0.44917884104558636,
+    "Larry Rhoden": 0.04311112833892001,
+    "Jon Hansen": 0.014319614954356142
   },
   "runoff_probabilities": {
     "p_runoff": 0.69998,

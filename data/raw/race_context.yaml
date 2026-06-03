@@ -1,4 +1,4 @@
-as_of_date: 2026-05-28
+as_of_date: 2026-06-02
 state: South Dakota
 party: Republican
 office: Governor
@@ -8,10 +8,13 @@ runoff_threshold_pct: 35.0
 primary_type: closed
 race_notes:
   - South Dakota uses a 35% threshold for gubernatorial primaries; if no candidate reaches it, the top two advance to a July 28 runoff.
-  - The 2026 Secretary of State results page visible before the election is explicitly marked as test mode and is not used as evidence of actual votes.
+  - As of the June 2 pre-results check, the official Secretary of State results page showed 0 ballots cast and 0 precincts reporting; no vote totals are used as forecast evidence.
+  - Primary-day nominee markets moved toward Toby Doeden, but market information remains capped as a context overlay rather than treated as polling.
   - Republicans held roughly 319,515 registrations on May 1, 2026, versus 137,320 Democrats and 157,297 NPA/IND registrants.
   - The winner of the Republican nomination is heavily favored in the November general election.
 source_urls:
   - https://www.sdnewswatch.org/south-dakota-voter-guide-primary-general-election/
   - https://sdsos.gov/elections-voting/upcoming-elections/voter-registration-totals/voter-registration-comparison-table.aspx
   - https://electionresults.sd.gov/Default.aspx
+  - https://robinhood.com/us/en/prediction-markets/elections/events/south-dakota-republican-governor-nominee-jun-02-2026/
+  - https://apnews.com/article/south-dakota-primary-945fbd3a0c1610da1a93bf4827f0909c
